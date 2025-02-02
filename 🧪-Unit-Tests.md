@@ -59,8 +59,10 @@
 ### Users
 
 - AddressValidator
+- Commands
 - EmailValidator
 - PhoneValidator
+- Queries
 - User
 
 ### Validators
