@@ -22,13 +22,11 @@
 ### Localization
 
 - Language
-- LanguageId
-- LanguageManager
 
 ### Passwords
 
 - Commands
-- OneTimePasswordT
+- OneTimePassword
 - Queries
 
 ### Realms
