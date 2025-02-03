@@ -19,6 +19,31 @@
 - ReplaceConfigurationCommand
 - UpdateConfigurationCommand
 
+### Contents
+
+- ContentId
+- ContentLocale
+- ContentTypeId
+- ReadPublishedContentQueryHandler
+- SearchPublishedContentsQueryHandler
+
+### Fields
+
+- BooleanProperties
+- DateTimeProperties
+- FieldType
+- FieldTypeId
+- FieldTypeProperties
+- NumberProperties
+- Placeholder
+- PropertiesExtensions
+- RelatedContentProperties
+- RichTextProperties
+- SelectOption
+- SelectProperties
+- StringProperties
+- TagsProperties
+
 ### Localization
 
 - Language
