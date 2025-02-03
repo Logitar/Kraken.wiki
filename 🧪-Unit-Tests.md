@@ -13,11 +13,6 @@
 - ReplaceConfigurationCommand
 - UpdateConfigurationCommand
 
-### Contents
-
-- ReadPublishedContentQueryHandler 🚧
-- SearchPublishedContentsQueryHandler 🚧
-
 ### Fields
 
 - BooleanProperties
