@@ -1,10 +1,8 @@
 ## Core
 
-- CustomizableExtensions
+### API Keys
 
-### Api Keys
-
-- Commands
+- Commands, except DeleteApiKeyCommandHandler
 - Queries
 
 ### Configuration
@@ -13,6 +11,10 @@
 - ReplaceConfigurationCommand
 - UpdateConfigurationCommand
 
+### Dictionaries
+
+- Commands, except DeleteDictionaryCommandHandler
+
 ### Fields
 
 - BooleanProperties
@@ -20,7 +22,6 @@
 - FieldType
 - FieldTypeProperties
 - NumberProperties
-- Placeholder
 - PropertiesExtensions
 - RelatedContentProperties
 - RichTextProperties
@@ -31,48 +32,56 @@
 
 ### Localization
 
-- Language
+- Language ⚠️
 
-### Passwords
+### Messages
 
 - Commands
-- OneTimePassword
+- Dictionaries
+- Message
 - Queries
+- Recipient ⚠️
+- Recipients ⚠️
+- Variables ⚠️
 
 ### Realms
 
-⚠️ Everything!
-✅ RealmId
+- Commands
+- Queries
+- Realm
 
 ### Roles
 
 - Commands
 - Queries
-- RoleManager
+
+### Senders
+
+- Commands, except DeleteSenderCommandHandler
+- Sender ⚠️
 
 ### Sessions
 
 - Commands
 - Queries
-- Session
+- Session ⚠️
 
-### Settings
+### Templates
 
-⚠️ Everything!
+- Commands, except DeleteTemplateContentHandler
 
 ### Tokens
 
-⚠️ Everything!
+- Commands ⚠️
 
 ### Users
 
-- AddressValidator
-- Commands
-- EmailValidator
-- PhoneValidator
-- Queries
+- Commands, except DeleteUserCommandHandler
 - User
 
 ### Validators
 
-⚠️ Everything!
+- IdentifierValidator ⚠️
+- LocaleValidator ⚠️
+- PhoneNumberValidator ⚠️
+- TimeZoneValidator ⚠️
