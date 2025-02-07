@@ -2,8 +2,9 @@
 
 ### API Keys
 
-- Commands, except DeleteApiKeyCommandHandler
-- Queries
+- AuthenticateApiKeyCommand
+- CreateOrReplaceApiKeyCommand
+- UpdateApiKeyCommand
 
 ### Configuration
 
@@ -13,75 +14,62 @@
 
 ### Dictionaries
 
-- Commands, except DeleteDictionaryCommandHandler
+- CreateOrReplaceDictionaryCommand
+- UpdateDictionaryCommand
 
 ### Fields
 
-- BooleanProperties
-- DateTimeProperties
+- DeleteFieldTypeCommand
 - FieldType
-- FieldTypeProperties
-- NumberProperties
-- PropertiesExtensions
-- RelatedContentProperties
-- RichTextProperties
-- SelectOption
-- SelectProperties
-- StringProperties
-- TagsProperties
-
-### Localization
-
-- Language ⚠️
 
 ### Messages
 
-- Commands
-- Dictionaries
 - Message
-- Queries
-- Recipient ⚠️
-- Recipients ⚠️
-- Variables ⚠️
+- SendMessageCommand
 
 ### Realms
 
-- Commands
-- Queries
+- CreateOrReplaceRealmCommand
 - Realm
+- UpdateRealmCommand
 
 ### Roles
 
-- Commands
-- Queries
+- CreateOrReplaceRoleCommand
+- UpdateRoleCommand
 
 ### Senders
 
-- Commands, except DeleteSenderCommandHandler
-- Sender ⚠️
+- CreateOrReplaceSenderCommand
+- Sender
+- SetDefaultSenderCommand
+- UpdateSenderCommand
 
 ### Sessions
 
-- Commands
-- Queries
-- Session ⚠️
+- CreateSessionCommand
+- RenewSessionCommand
+- Session
+- SignInSessionCommand
+- SignOutSessionCommand
 
 ### Templates
 
-- Commands, except DeleteTemplateContentHandler
+- CreateOrReplaceTemplateCommand
+- UpdateTemplateCommand
 
 ### Tokens
 
-- Commands ⚠️
+- CreateTokenCommand
+- ValidateTokenCommand
 
 ### Users
 
-- Commands, except DeleteUserCommandHandler
+- AuthenticateUserCommand
+- CreateOrReplaceUserCommand
+- RemoveUserIdentifierCommand
+- ResetUserPasswordCommand
+- SaveUserIdentifierCommand
+- SignOutUserCommand
+- UpdateUserCommand
 - User
-
-### Validators
-
-- IdentifierValidator ⚠️
-- LocaleValidator ⚠️
-- PhoneNumberValidator ⚠️
-- TimeZoneValidator ⚠️
